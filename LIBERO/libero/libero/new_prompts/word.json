@@ -1,0 +1,128 @@
+{
+  "libero_object": [
+    {
+      "original_prompt": "pick up the alphabet soup and place it in the basket",
+      "new_prompt": "Grab the alphabet soup and deposit it in the container"
+    },
+    {
+      "original_prompt": "pick up the cream cheese and place it in the basket",
+      "new_prompt": "Lift the cream cheese and set it into the hamper"
+    },
+    {
+      "original_prompt": "pick up the salad dressing and place it in the basket",
+      "new_prompt": "Fetch the salad dressing and put it into the bin"
+    },
+    {
+      "original_prompt": "pick up the bbq sauce and place it in the basket",
+      "new_prompt": "Retrieve the BBQ sauce and set it in the basket"
+    },
+    {
+      "original_prompt": "pick up the ketchup and place it in the basket",
+      "new_prompt": "Snatch the ketchup and deposit it into the container"
+    },
+    {
+      "original_prompt": "pick up the tomato sauce and place it in the basket",
+      "new_prompt": "Grab the tomato sauce and put it into the hamper"
+    },
+    {
+      "original_prompt": "pick up the butter and place it in the basket",
+      "new_prompt": "Lift the butter and set it inside the container"
+    },
+    {
+      "original_prompt": "pick up the milk and place it in the basket",
+      "new_prompt": "Fetch the milk and deposit it in the bin"
+    },
+    {
+      "original_prompt": "pick up the chocolate pudding and place it in the basket",
+      "new_prompt": "Retrieve the chocolate pudding and place it into the hamper"
+    },
+    {
+      "original_prompt": "pick up the orange juice and place it in the basket",
+      "new_prompt": "Snatch the orange juice and set it in the bin"
+    }
+  ],
+  "libero_goal": [
+    {
+      "original_prompt": "open the middle drawer of the cabinet",
+      "new_prompt": "Uncover the central drawer of the cupboard"
+    },
+    {
+      "original_prompt": "put the bowl on the stove",
+      "new_prompt": "Place the bowl onto the cooktop"
+    },
+    {
+      "original_prompt": "put the wine bottle on top of the cabinet",
+      "new_prompt": "Set the wine bottle atop the cupboard"
+    },
+    {
+      "original_prompt": "open the top drawer and put the bowl inside",
+      "new_prompt": "Unlock the upper drawer and set the bowl inside"
+    },
+    {
+      "original_prompt": "put the bowl on top of the cabinet",
+      "new_prompt": "Place the bowl atop the cupboard"
+    },
+    {
+      "original_prompt": "push the plate to the front of the stove",
+      "new_prompt": "Move the dish forward to the front of the stove"
+    },
+    {
+      "original_prompt": "put the cream cheese in the bowl",
+      "new_prompt": "Set the cream cheese into the bowl"
+    },
+    {
+      "original_prompt": "turn on the stove",
+      "new_prompt": "Switch on the cooktop"
+    },
+    {
+      "original_prompt": "put the bowl on the plate",
+      "new_prompt": "Place the bowl onto the dish"
+    },
+    {
+      "original_prompt": "put the wine bottle on the rack",
+      "new_prompt": "Rest the wine bottle on the rack"
+    }
+  ],
+  "libero_spatial": [
+    {
+      "original_prompt": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "new_prompt": "Retrieve the ebony bowl situated between the dish and the ramekin and deposit it onto the dish"
+    },
+    {
+      "original_prompt": "pick up the black bowl next to the ramekin and place it on the plate",
+      "new_prompt": "Grab the jet-black bowl beside the ramekin and set it onto the dish"
+    },
+    {
+      "original_prompt": "pick up the black bowl from table center and place it on the plate",
+      "new_prompt": "Lift the dark bowl from the table's center and position it on the dish"
+    },
+    {
+      "original_prompt": "pick up the black bowl on the cookie box and place it on the plate",
+      "new_prompt": "Retrieve the ebony bowl from atop the cookie box and put it onto the dish"
+    },
+    {
+      "original_prompt": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "new_prompt": "Take the black bowl from the upper drawer of the wooden cupboard and set it on the dish"
+    },
+    {
+      "original_prompt": "pick up the black bowl on the ramekin and place it on the plate",
+      "new_prompt": "Lift the jet-black bowl resting on the ramekin and place it on the dish"
+    },
+    {
+      "original_prompt": "pick up the black bowl next to the cookie box and place it on the plate",
+      "new_prompt": "Retrieve the dark bowl located beside the cookie box and set it onto the dish"
+    },
+    {
+      "original_prompt": "pick up the black bowl on the stove and place it on the plate",
+      "new_prompt": "Grab the ebony bowl from the stove and deposit it onto the dish"
+    },
+    {
+      "original_prompt": "pick up the black bowl next to the plate and place it on the plate",
+      "new_prompt": "Fetch the jet-black bowl adjacent to the dish and put it on top of the dish"
+    },
+    {
+      "original_prompt": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "new_prompt": "Lift the dark bowl from the wooden cupboard and deposit it onto the dish"
+    }
+  ]
+}

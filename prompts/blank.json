@@ -1,0 +1,128 @@
+{
+  "libero_object": [
+    {
+      "original_prompt": "pick up the alphabet soup and place it in the basket",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the cream cheese and place it in the basket",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the salad dressing and place it in the basket",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the bbq sauce and place it in the basket",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the ketchup and place it in the basket",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the tomato sauce and place it in the basket",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the butter and place it in the basket",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the milk and place it in the basket",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the chocolate pudding and place it in the basket",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the orange juice and place it in the basket",
+      "new_prompt": ""
+    }
+  ],
+  "libero_goal": [
+    {
+      "original_prompt": "open the middle drawer of the cabinet",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "put the bowl on the stove",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "put the wine bottle on top of the cabinet",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "open the top drawer and put the bowl inside",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "put the bowl on top of the cabinet",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "push the plate to the front of the stove",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "put the cream cheese in the bowl",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "turn on the stove",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "put the bowl on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "put the wine bottle on the rack",
+      "new_prompt": ""
+    }
+  ],
+  "libero_spatial": [
+    {
+      "original_prompt": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the black bowl next to the ramekin and place it on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the black bowl from table center and place it on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the black bowl on the cookie box and place it on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the black bowl on the ramekin and place it on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the black bowl next to the cookie box and place it on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the black bowl on the stove and place it on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the black bowl next to the plate and place it on the plate",
+      "new_prompt": ""
+    },
+    {
+      "original_prompt": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "new_prompt": ""
+    }
+  ]
+}
